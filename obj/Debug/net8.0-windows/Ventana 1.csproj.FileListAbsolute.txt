@@ -1,0 +1,16 @@
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\bin\Debug\net8.0-windows\Ventana 1.exe
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\bin\Debug\net8.0-windows\Ventana 1.deps.json
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\bin\Debug\net8.0-windows\Ventana 1.runtimeconfig.json
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\bin\Debug\net8.0-windows\Ventana 1.dll
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\bin\Debug\net8.0-windows\Ventana 1.pdb
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana_1.Form1.resources
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana 1.csproj.GenerateResource.cache
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana 1.AssemblyInfoInputs.cache
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana 1.AssemblyInfo.cs
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana 1.csproj.CoreCompileInputs.cache
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana 1.dll
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\refint\Ventana 1.dll
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana 1.pdb
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\Ventana 1.genruntimeconfig.cache
+C:\Users\cscto\OneDrive\Documentos\Mayo-Agosto 2026\Programación Orientada a Eventos\Ventana 1\Ventana 1\obj\Debug\net8.0-windows\ref\Ventana 1.dll
